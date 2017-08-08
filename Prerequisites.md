@@ -1,0 +1,1 @@
+This page will detail the Azure specific prerequisites for using the connectors.
