@@ -11,7 +11,7 @@ from Microsoft Azure hubs and devices.
 
 ---
 **The documentation for these connectors are separated by target audience below or specific topic in the sidebar:**
-* [General Information](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide) Provides product overview information, prerequisites, & instructions for submitting issues. 
+* [General Information](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide) Provides revision details, product overview information, prerequisites, & instructions for submitting issues. 
 * [Developer Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
 Includes documentation for compiling the code, submitting change requests, & suplemental SDK resources.
 * [User Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
