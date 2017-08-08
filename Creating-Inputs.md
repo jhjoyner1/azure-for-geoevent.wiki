@@ -1,0 +1,1 @@
+This topic will explore creating the different types of input connectors.
