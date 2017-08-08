@@ -1,4 +1,3 @@
-![](https://raw.githubusercontent.com/wiki/jhjoyner1/azure-for-geoevent/AzureConnectorsBand.jpg)
 
 # Azure Connectors
 
@@ -14,8 +13,7 @@ from Microsoft Azure hubs and devices. This tutorial will walk you through
 deploying the Azure Connectors for GeoEvent Server.
 
 
-Prerequisites
-=============
+### Prerequisites
 
 In order to use the Azure Connector for GeoEvent Server you must have:
 
