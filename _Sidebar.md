@@ -1,4 +1,3 @@
-# Quick Links
 ## General Information
 * [Product Overview](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
 * [Prerequisites](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
