@@ -5,7 +5,7 @@
 * [Submitting Issues](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Submitting-Issues)
 
 ## [Developer Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
-* [Compiling the code](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Compiling-the-Codee)
+* [Compiling the code](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Compiling-the-Code)
 * [Code Change Requests](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Code-Change-Requests)
 * [SDK Resources](https://github.com/jhjoyner1/azure-for-geoevent/wiki/SDK-Resources)
 
