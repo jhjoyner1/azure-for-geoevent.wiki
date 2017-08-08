@@ -7,10 +7,11 @@ satisfying a growing demand across multiple industries to include real-time
 streaming data into everyday GIS applications, workflows, and analyses.
 
 The Azure Connectors for GeoEvent Server allows you to receive real-time data
-from Microsoft Azure hubs and devices. This tutorial will walk you through
-deploying the Azure Connectors for GeoEvent Server.
+from Microsoft Azure hubs and devices.
 
-The following links provide more information about the ArcGIS GeoEvent Server:
+**The documentation for these connectors are separated into Developer and User focused topics. Please select the topic that best fits your needs:**
 
-* [ArcGIS GeoEvent Server | Real-Time Mapping & Analytics – Esri](http://www.esri.com/arcgis/products/geoevent-server)
-* [ArcGIS GeoEvent Server | Product Documentation](http://server.arcgis.com/en/geoevent/)
+* [Developer Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
+Includes documentation for compiling the code, submitting change requests, & suplemental SDK resources.
+* [User Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
+Includes links for downloading the compiled connectors, documentation deploying into ArcGIS GeoEvent Server, & getting started using the connectors. 
