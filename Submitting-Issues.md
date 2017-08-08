@@ -1,0 +1,1 @@
+This page will direct users to submit issues to the GeoEvent team alias or through Esri Support and not through the primary GitHub Issues which is not monitored.
