@@ -10,7 +10,7 @@ The Azure Connectors for GeoEvent Server allows you to receive real-time data
 from Microsoft Azure hubs and devices.
 
 ---
-**The documentation for these connectors are separated by topic below or specific pages in the sidebar:**
+**The documentation for these connectors are separated by target audience below or specific topic in the sidebar:**
 * [General Information](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide) Provides product overview information, prerequisites, & instructions for submitting issues. 
 * [Developer Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
 Includes documentation for compiling the code, submitting change requests, & suplemental SDK resources.
