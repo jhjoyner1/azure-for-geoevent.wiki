@@ -1,7 +1,7 @@
-**Azure Connector for GeoEvent Server**
-
-Introduction
+Azure Connector for GeoEvent Server
 ============
+
+**Introduction**
 
 [ArcGIS GeoEvent
 Server](http://www.esri.com/software/arcgis/arcgisserver/extensions/geoevent-extension)
