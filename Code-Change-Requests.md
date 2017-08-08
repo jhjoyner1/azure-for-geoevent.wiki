@@ -1,0 +1,1 @@
+This page will document the contribution guidelines for developers wanting to add to the project.
