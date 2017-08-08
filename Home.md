@@ -15,4 +15,4 @@ from Microsoft Azure hubs and devices.
 * [Developer Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
 Includes documentation for compiling the code, submitting change requests, & suplemental SDK resources.
 * [User Guide](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
-Includes links for downloading the compiled connectors, instructions for deploying/configuring connectors, & creating inputs/outputs within GeoEvent Server. 
+Includes links for downloading the compiled connectors, instructions for deploying/configuring connectors, & creating inputs/outputs within ArcGIS GeoEvent Server. 
