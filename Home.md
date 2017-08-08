@@ -1,4 +1,5 @@
-Azure Connector for GeoEvent Server
+![](https://raw.githubusercontent.com/wiki/jhjoyner1/azure-for-geoevent/AzureConnectorsBand.jpg)
+Azure Connectors for GeoEvent Server
 ============
 
 **Introduction**
@@ -9,6 +10,6 @@ can be used to incorporate real-time event data into the ArcGIS platform,
 satisfying a growing demand across multiple industries to include real-time
 streaming data into everyday GIS applications, workflows, and analyses.
 
-The Azure Connector for GeoEvent Server allows you to receive real-time data
+The Azure Connectors for GeoEvent Server allows you to receive real-time data
 from Microsoft Azure hubs and devices. This tutorial will walk you through
-deploying the Azure Connector for GeoEvent Server.
+deploying the Azure Connectors for GeoEvent Server.
