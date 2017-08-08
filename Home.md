@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/wiki/jhjoyner1/azure-for-geoevent/images/AzureConnectorsBand.jpg)
 
+### Quick Links
+
 1. <a href="#intro">Introduction</a>
 1. <a href="#prereq">Prerequisites</a>
 
