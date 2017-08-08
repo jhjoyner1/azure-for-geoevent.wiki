@@ -10,7 +10,7 @@
 * [SDK Resources](https://github.com/jhjoyner1/azure-for-geoevent/wiki/Developer-Guide)
 
 ## User Guide
-* [Downloading Complied Code](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
+* [Download](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
 * [Deploying Connectors](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
 * [Configuring Connectors](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
 * [Creating Inputs](https://github.com/jhjoyner1/azure-for-geoevent/wiki/User-Guide)
